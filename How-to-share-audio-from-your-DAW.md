@@ -1,5 +1,3 @@
-Welcome to the muse-app-wiki wiki!
-
 In order to share audio from your DAW, start by selecting Muse Audio Share (System Audio) from Muse’s Overview or Audio settings. (Pics 1 and 2)
 Once properly shared, you will see Muse Audio Share in the Sidebar input list (pic 3)
 
