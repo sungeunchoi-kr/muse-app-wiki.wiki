@@ -17,6 +17,7 @@ NOTE: when using Muse Audio Share, Local Loopback should be enabled so that you 
 Muse does this automatically for you, but to manually enable or disable local loopback, open Muse settings, click the Audio tab, click “disable automatic loopback management” and click the switch next to Muse Audio Share to toggle loopback on or off 
 (Loopback pic)
 
+![windows-pic-2](https://user-images.githubusercontent.com/9122684/138911123-3f60fba2-b54f-4122-83e1-175f782d55c0.gif)
 
 How to share audio from your DAW with NO delay (for musicians)
 
