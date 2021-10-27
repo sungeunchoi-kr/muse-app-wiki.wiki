@@ -33,7 +33,7 @@ To properly configure Muse Multi-Output, it's important to follow these directio
 - Select the Muse Multi-Output device in the list to the left
 - Set the Master Device to be your computer's built-in output (sometimes called MacBook Pro Speakers or similar) and make sure it's at the top of the list. 
 - Select Muse Audio Share and the other audio devices that you want to share audio to (such as your external speakers, an audio interface, etc.)
-- Enable "Drift Correction" for Muse Audio Share. It's highly recommended to enable Drift Correction for all devices except the Master Device/Clock Source
+- Enable "Drift Correction" for Muse Audio Share. It's highly recommended that you enable Drift Correction for all devices except the Master Device/Clock Source
 - Lastly, if you want Muse to automatically configure Local Loopback, right click Muse Multi-Output and select "Use This Device For Sound Output"
 
 (pic)
