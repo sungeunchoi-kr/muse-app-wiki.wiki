@@ -51,25 +51,7 @@ NOTE: If you do NOT intend on playing audio through the computer's built-in outp
 4. Select Muse Multi-Output as your DAW audio output 
 
 
-- Start by opening Audio MIDI Setup, you can find it in Applications > Utilities, or you can search for it in Finder (multi-output1-multi-output2)
-- If you don’t see the list of audio devices, verify that Audio Devices is enabled in Audio MIDI Setup > Window > Audio Devices (multi-output3)
-- Once you see the list of audio devices, if you don’t see Muse Multi-Output, you will need to manually create it and name it Muse Multi-Output. 
-- You can do this by clicking the plus (+) sign at the bottom left of the Audio MIDI Setup window, then click “Create Multi-Output Device” (multi-output4)
-- Once created, double click the name to rename it to “Muse Multi-Output” (multi-output5)
 
-To properly configure the Multi-Output device, it’s important to follow these directions or it may not work properly.
-1. Set the Master Device to be your computer’s built-in output. In this case, it is MacBook Pro Speakers since these are the speakers built-in to my machine
-2. Select Muse Audio Share from the list in the Multi-Output device, and enable “Drift Correction” 
-3. Select your desired Output, such as your external speakers, an audio interface, etc. In this case, it is AudioBox USB
-4. If you do not intend on playing audio through computer’s built-in output, click the built-in output from the list on the left, and select “Mute” on this device (multi-output6)
-5. Lastly, if you would like Muse to automatically configure Local Loopback, right click Muse Multi-Output and select “Use This Device For Sound Output”  (multi-output7)
-
-In the end, the Muse Multi-Output device should look like this (multi-output final)
-
-
-Now that Muse Multi-Output is properly configured, you will have to select Muse Audio Share from Muse settings
-
-In order to share audio from your DAW, start by selecting Muse Audio Share (System Audio) from Muse’s Overview or Audio settings. (Pics 1 and 2)
 Once properly shared, you will see Muse Audio Share in the Sidebar input list (pic 3)
 Local Loopback should be OFF when using Muse Multi-Output. This will prevent an echo
 
