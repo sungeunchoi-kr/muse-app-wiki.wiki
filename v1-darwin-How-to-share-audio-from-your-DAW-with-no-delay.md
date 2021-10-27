@@ -63,16 +63,9 @@ To manually enable or disable Local Loopback, open Muse settings, click the Audi
 
 ![loopback-off](https://user-images.githubusercontent.com/7818811/138992844-f3d19289-f3b8-428e-b833-e000f8275303.gif)
 
-5\. Select Muse Multi-Output as your DAW audio output 
+5\. Select Muse Multi-Output as your DAW's audio output 
 
-Then set Muse Multi-Output as your DAW’s output.
-To do this, set the output by opening your DAW’s audio settings. (Cubase users can follow the Cubase tutorial here)
-(Pics DAW1, DAW2, DAW3)
-
-Open DAW Settings,
-Click Audio settings
-Select Muse Multi-Output as the output
+![DAW1-3](https://user-images.githubusercontent.com/7818811/138992838-b9f594ba-8f90-41d2-91af-fa7844780615.gif)
 
 
 Now everyone in the session should be able to hear your DAW, and you won’t hear an echo or playback delay
-[Test Link](https://www.google.com/)
