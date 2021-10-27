@@ -46,7 +46,7 @@ NOTE: If you do NOT intend on playing audio through the computer's built-in outp
 ![multi-output6](https://user-images.githubusercontent.com/7818811/138998703-d12b2b44-8e10-4662-b3fd-6f9640c5efdb.png)
 
 
-4\. Disable Local Loopback in Muse audio settings
+4\. Disable Local Loopback in Muse Audio Settings
 
 If you want Muse to automatically configure Local Loopback, open Audio MIDI Setup, right click Muse Multi-Output in the list to the left, and select "Use This Device For Sound Output"
 
