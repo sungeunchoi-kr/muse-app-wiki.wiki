@@ -16,7 +16,12 @@ Open Audio MIDI Setup by clicking the link below or by navigating to the app in 
 
 If you don't see the list of audio devices, open the Audio Devices window select Audio Devices from the Windows drop down menu in Audio MIDI Setup.
 
-(update)[multi-output3](https://user-images.githubusercontent.com/7818811/138993517-9def486d-0307-41b1-a718-cc9f65285fab.png)
+(update)
+![multi-output3](https://user-images.githubusercontent.com/7818811/138993517-9def486d-0307-41b1-a718-cc9f65285fab.png)
+
+If you don't see Muse Multi-Output in the list already, create a Multi-Output device by clicking the + icon at the bottom left of the window, then select Create Multi-Output Device.
+
+![multi-output4](https://user-images.githubusercontent.com/7818811/138993932-f9083eb8-cf64-4b08-8d3e-3e2cfb1c925a.png)
 
 3. Disable Local Loopback in Muse audio settings
 4. Select Muse Multi-Output as your DAW audio output 
