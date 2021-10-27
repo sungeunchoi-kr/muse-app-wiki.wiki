@@ -1,12 +1,26 @@
-How to share audio from your DAW with NO delay (for musicians)
+In order to share audio from your DAW with no latency, you will have to use the Muse Multi-Output device instead of Muse Audio Share.
 
-SUMMARY
-1. Create Muse Multi-Output in Audio MIDI Setup
-2. Select Muse Audio Share from Muse audio settings
+1. Select Muse Audio Share (System Audio) below or from Muse’s Overview or Audio settings. 
+
+!!MuseSystemAudioDeviceButton
+
+
+
+2. Create Muse Multi-Output in Audio MIDI Setup
+
+Open Audio MIDI Setup by clicking the link below or by navigating to the app in Finder > Applications > Utilities
+
+!!MacAudioMidiSetup
+
+![multi-output1-2](https://user-images.githubusercontent.com/7818811/138992897-22e45526-0b89-44d6-ac9b-4d33e4020506.gif)
+
+If you don't see the list of audio devices, open the Audio Devices window select Audio Devices from the Windows drop down menu in Audio MIDI Setup.
+
+(update)[multi-output3](https://user-images.githubusercontent.com/7818811/138993517-9def486d-0307-41b1-a718-cc9f65285fab.png)
+
 3. Disable Local Loopback in Muse audio settings
 4. Select Muse Multi-Output as your DAW audio output 
 
-In order to share audio from your DAW with no latency, you will have to use the Muse Multi-Output device instead of Muse Audio Share.
 
 - Start by opening Audio MIDI Setup, you can find it in Applications > Utilities, or you can search for it in Finder (multi-output1-multi-output2)
 - If you don’t see the list of audio devices, verify that Audio Devices is enabled in Audio MIDI Setup > Window > Audio Devices (multi-output3)
@@ -46,4 +60,3 @@ Select Muse Multi-Output as the output
 
 Now everyone in the session should be able to hear your DAW, and you won’t hear an echo or playback delay
 [Test Link](https://www.google.com/)
-!!MacAudioMidiSetup
