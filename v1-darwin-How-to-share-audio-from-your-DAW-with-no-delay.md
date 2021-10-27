@@ -1,12 +1,12 @@
 In order to share audio from your DAW with no latency, you will have to use the Muse Multi-Output device instead of Muse Audio Share.
 
-1. Select Muse Audio Share (System Audio) below or from Muse’s Overview or Audio settings. 
+1\. Select Muse Audio Share (System Audio) below or from Muse’s Overview or Audio settings. 
 
 !!MuseSystemAudioDeviceButton
 
 
 
-2. Create Muse Multi-Output in Audio MIDI Setup
+2\. Create Muse Multi-Output in Audio MIDI Setup
 
 Open Audio MIDI Setup by clicking the link below or by navigating to the app in Finder > Applications > Utilities
 
@@ -27,7 +27,7 @@ If you don't see Muse Multi-Output in the list already, create a Multi-Output de
 
 Once created, double click the name to rename it to "Muse Multi-Output"
 
-3. Configure Muse Multi-Output
+3\. Configure Muse Multi-Output
 
 To properly configure Muse Multi-Output, it's important to follow these directions or it may not work properly.
 - Select the Muse Multi-Output device in the list to the left
@@ -47,8 +47,8 @@ NOTE: If you do NOT intend on playing audio through the computer's built-in outp
 (pic)
 
 
-3. Disable Local Loopback in Muse audio settings
-4. Select Muse Multi-Output as your DAW audio output 
+4\. Disable Local Loopback in Muse audio settings
+5\. Select Muse Multi-Output as your DAW audio output 
 
 
 
