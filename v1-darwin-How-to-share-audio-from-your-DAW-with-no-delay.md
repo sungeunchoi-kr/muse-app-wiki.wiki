@@ -36,9 +36,6 @@ To properly configure Muse Multi-Output, it's important to follow these directio
 - Set the Master Device to be your computer's built-in output (sometimes called MacBook Pro Speakers or similar) and make sure it's at the top of the list. 
 - Select Muse Audio Share and the other audio devices that you want to share audio to (such as your external speakers, an audio interface, etc.)
 - Enable "Drift Correction" for Muse Audio Share. It's highly recommended that you enable Drift Correction for all devices except the Master Device/Clock Source
-- Lastly, if you want Muse to automatically configure Local Loopback, right click Muse Multi-Output and select "Use This Device For Sound Output"
-
-![multi-output7](https://user-images.githubusercontent.com/7818811/138998708-a88439f3-a610-4d05-8963-ad980e2eec1a.png)
 
 In the end, the Muse Multi-Output device should look like this:
 
@@ -50,17 +47,23 @@ NOTE: If you do NOT intend on playing audio through the computer's built-in outp
 
 
 4\. Disable Local Loopback in Muse audio settings
-5\. Select Muse Multi-Output as your DAW audio output 
 
+If you want Muse to automatically configure Local Loopback, open Audio MIDI Setup, right click Muse Multi-Output in the list to the left, and select "Use This Device For Sound Output"
 
+![multi-output7](https://user-images.githubusercontent.com/7818811/138998708-a88439f3-a610-4d05-8963-ad980e2eec1a.png)
 
-Once properly shared, you will see Muse Audio Share in the Sidebar input list (pic 3)
-Local Loopback should be OFF when using Muse Multi-Output. This will prevent an echo
+Local Loopback should be DISABLED when using Muse Multi-Output. This will prevent an echo.
+If Muse is automatically configuring Local Loopback, you will see that Local Loopback is DISABLED under Muse Audio Share in the Sidebar input list
 
+(pic)
 
-To manually enable or disable local loopback, open Muse settings, click the Audio tab, click “disable automatic loopback management” and click the switch next to Muse Audio Share to toggle loopback on or off 
+If Local Loopback is still enabled, you will need to manually disable it.
+
+To manually enable or disable Local Loopback, open Muse settings, click the Audio tab, click “disable automatic loopback management” and click the switch next to Muse Audio Share to toggle loopback on or off 
+
 (Loopback pic)
 
+5\. Select Muse Multi-Output as your DAW audio output 
 
 Then set Muse Multi-Output as your DAW’s output.
 To do this, set the output by opening your DAW’s audio settings. (Cubase users can follow the Cubase tutorial here)
