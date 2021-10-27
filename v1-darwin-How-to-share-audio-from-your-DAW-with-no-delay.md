@@ -1,3 +1,5 @@
+If you are a musician and delay is making it difficult to play in time, follow this tutorial to remove playback delay.
+
 In order to share audio from your DAW with no latency, you will have to use the Muse Multi-Output device instead of Muse Audio Share.
 
 1\. Select Muse Audio Share (System Audio) below or from Muse’s Overview or Audio settings. 
