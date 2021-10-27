@@ -23,9 +23,11 @@ If you already see Muse Multi-Output in the list, skip to step 3. Configure Muse
 
 If you don't see Muse Multi-Output in the list already, create a Multi-Output device by clicking the + icon at the bottom left of the window, then select Create Multi-Output Device.
 
-![multi-output4](https://user-images.githubusercontent.com/7818811/138993932-f9083eb8-cf64-4b08-8d3e-3e2cfb1c925a.png)
+![multi-output4](https://user-images.githubusercontent.com/7818811/138998695-1eb63508-772a-4401-b207-9cf13801859c.png)
 
 Once created, double click the name to rename it to "Muse Multi-Output"
+
+![multi-output5](https://user-images.githubusercontent.com/7818811/138998699-abf02510-4136-4988-875a-32b8d9872875.png)
 
 3\. Configure Muse Multi-Output
 
@@ -36,15 +38,15 @@ To properly configure Muse Multi-Output, it's important to follow these directio
 - Enable "Drift Correction" for Muse Audio Share. It's highly recommended that you enable Drift Correction for all devices except the Master Device/Clock Source
 - Lastly, if you want Muse to automatically configure Local Loopback, right click Muse Multi-Output and select "Use This Device For Sound Output"
 
-(pic)
+![multi-output7](https://user-images.githubusercontent.com/7818811/138998708-a88439f3-a610-4d05-8963-ad980e2eec1a.png)
 
 In the end, the Muse Multi-Output device should look like this:
 
-(pic)
+![multi-output final](https://user-images.githubusercontent.com/7818811/138998673-559b27ee-0e1f-4362-ba44-51a140b1d8f8.png)
 
 NOTE: If you do NOT intend on playing audio through the computer's built-in output, click the built-in output from the list on the left, and select "Mute" on this device. Otherwise, audio will also play from your built-in speakers.
 
-(pic)
+![multi-output6](https://user-images.githubusercontent.com/7818811/138998703-d12b2b44-8e10-4662-b3fd-6f9640c5efdb.png)
 
 
 4\. Disable Local Loopback in Muse audio settings
