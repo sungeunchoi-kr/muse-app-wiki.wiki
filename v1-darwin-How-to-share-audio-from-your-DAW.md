@@ -1,18 +1,14 @@
-HI In order to share audio from your DAW, start by selecting Muse Audio Share (System Audio) from Muse’s Overview or Audio settings. (Pics 1 and 2)
-Once properly shared, you will see Muse Audio Share in the Sidebar input list (pic 3)
-
-[Test Link](https://www.google.com/)
+1. Select Muse Audio Share (System Audio) below or from Muse’s Overview or Audio settings. 
 
 !!MuseSystemAudioDeviceButton
 
-!!MacAudioMidiSetup
+Once properly shared, you will see Muse Audio Share in the Sidebar input list
 
-![01-muse-settings-overview](https://user-images.githubusercontent.com/9122684/138826652-c6c23bd1-05ab-41ca-bd3a-afd48f7c9a7f.jpg)
+![01-muse-settings-overview](https://user-images.githubusercontent.com/7818811/138990684-659be76e-b2c1-4074-8dcd-2acdad707203.png)
 
-After you select Muse Audio Share in the Muse app, you will have to set Muse Audio Share as your DAW’s output.
-To do this, set the output by opening your DAW’s audio settings. (Cubase users can follow the Cubase tutorial here)
+2. Set Muse Audio Share as your DAW's audio output (Cubase users can follow the Cubase tutorial here)
 
-![windows-pic-1](https://user-images.githubusercontent.com/9122684/138988409-79c2970b-dc32-4b70-88b3-977722485f32.jpg)
+![daw-output](https://user-images.githubusercontent.com/7818811/138990988-bfcc1ffb-ba4e-4cb8-95e7-284ab5ba920d.gif) 
 
 Open DAW Settings,
 Click Audio settings
@@ -72,3 +68,5 @@ Select Muse Multi-Output as the output
 
 
 Now everyone in the session should be able to hear your DAW, and you won’t hear an echo or playback delay
+[Test Link](https://www.google.com/)
+!!MacAudioMidiSetup
