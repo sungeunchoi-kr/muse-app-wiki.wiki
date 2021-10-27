@@ -1,7 +1,7 @@
 1. Select Muse Audio Share (System Audio) below or from Muse’s Overview or Audio settings. 
 
 !!MuseSystemAudioDeviceButton
-</ br>
+
 Once properly shared, you will see Muse Audio Share in the Sidebar input list
 
 ![01-muse-settings-overview](https://user-images.githubusercontent.com/7818811/138990684-659be76e-b2c1-4074-8dcd-2acdad707203.png)
