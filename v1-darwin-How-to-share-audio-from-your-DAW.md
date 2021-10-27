@@ -10,6 +10,8 @@ Once properly shared, you will see Muse Audio Share in the Sidebar input list (p
 After you select Muse Audio Share in the Muse app, you will have to set Muse Audio Share as your DAW’s output.
 To do this, set the output by opening your DAW’s audio settings. (Cubase users can follow the Cubase tutorial here)
 
+![windows-pic-1](https://user-images.githubusercontent.com/9122684/138988409-79c2970b-dc32-4b70-88b3-977722485f32.jpg)
+
 Open DAW Settings,
 Click Audio settings
 Select Muse Audio Share as the output
