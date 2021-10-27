@@ -10,14 +10,12 @@ Once properly shared, you will see Muse Audio Share in the Sidebar input list
 
 ![daw-output](https://user-images.githubusercontent.com/7818811/138990988-bfcc1ffb-ba4e-4cb8-95e7-284ab5ba920d.gif) 
 
-Open DAW Settings,
-Click Audio settings
-Select Muse Audio Share as the output
 
-Now that you’re properly set up you should be able to share audio from anywhere on your computer with the session
-NOTE: when using Muse Audio Share, Local Loopback should be enabled so that you can also hear the audio. Local Loopback should only be disabled when using Muse Multi-Output.
-Muse does this automatically for you, but to manually enable or disable local loopback, open Muse settings, click the Audio tab, click “disable automatic loopback management” and click the switch next to Muse Audio Share to toggle loopback on or off 
-(Loopback pic)
+NOTE: when using Muse Audio Share, Local Loopback should be ENABLED so that you can also hear the audio. Local Loopback should only be disabled when using Muse Multi-Output.
+
+To manually enable or disable Local Loopback, open Muse settings, click the Audio tab, click “disable automatic loopback management” and click the switch next to Muse Audio Share to toggle loopback on or off 
+
+![loopback](https://user-images.githubusercontent.com/7818811/138991820-7c99c3fa-2ca3-4348-9292-c626123e2794.png)
 
 ![windows-pic-2](https://user-images.githubusercontent.com/9122684/138911123-3f60fba2-b54f-4122-83e1-175f782d55c0.gif)
 
