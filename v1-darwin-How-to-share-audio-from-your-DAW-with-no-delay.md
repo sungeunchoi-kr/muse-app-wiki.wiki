@@ -19,9 +19,33 @@ If you don't see the list of audio devices, open the Audio Devices window select
 (update)
 ![multi-output3](https://user-images.githubusercontent.com/7818811/138993517-9def486d-0307-41b1-a718-cc9f65285fab.png)
 
+If you already see Muse Multi-Output in the list, skip to step 3. Configure Muse Multi-Output
+
 If you don't see Muse Multi-Output in the list already, create a Multi-Output device by clicking the + icon at the bottom left of the window, then select Create Multi-Output Device.
 
 ![multi-output4](https://user-images.githubusercontent.com/7818811/138993932-f9083eb8-cf64-4b08-8d3e-3e2cfb1c925a.png)
+
+Once created, double click the name to rename it to "Muse Multi-Output"
+
+3. Configure Muse Multi-Output
+
+To properly configure Muse Multi-Output, it's important to follow these directions or it may not work properly.
+- Select the Muse Multi-Output device in the list to the left
+- Set the Master Device to be your computer's built-in output (sometimes called MacBook Pro Speakers or similar) and make sure it's at the top of the list. 
+- Select Muse Audio Share and the other audio devices that you want to share audio to (such as your external speakers, an audio interface, etc.)
+- Enable "Drift Correction" for Muse Audio Share. It's highly recommended to enable Drift Correction for all devices except the Master Device/Clock Source
+- Lastly, if you want Muse to automatically configure Local Loopback, right click Muse Multi-Output and select "Use This Device For Sound Output"
+
+(pic)
+
+In the end, the Muse Multi-Output device should look like this:
+
+(pic)
+
+NOTE: If you do NOT intend on playing audio through the computer's built-in output, click the built-in output from the list on the left, and select "Mute" on this device. Otherwise, audio will also play from your built-in speakers.
+
+(pic)
+
 
 3. Disable Local Loopback in Muse audio settings
 4. Select Muse Multi-Output as your DAW audio output 
