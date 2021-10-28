@@ -62,7 +62,8 @@ If Local Loopback is still enabled, you will need to manually disable it.
 
 To manually enable or disable Local Loopback, open Muse settings, click the Audio tab, click “disable automatic loopback management” and click the switch next to Muse Audio Share to toggle loopback on or off.
 
-![loopback-off](https://user-images.githubusercontent.com/7818811/138992844-f3d19289-f3b8-428e-b833-e000f8275303.gif)
+![loopback-off](https://user-images.githubusercontent.com/7818811/139194307-f2ab2849-4db3-425b-a11c-dd71153df483.png)
+
 
 5\. Select Muse Multi-Output as your DAW's audio output 
 
