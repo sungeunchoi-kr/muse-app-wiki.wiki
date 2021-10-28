@@ -18,14 +18,13 @@ Open Audio MIDI Setup by clicking the link below or by navigating to the app in 
 
 If you don't see the list of audio devices, open the Audio Devices window and select Show Audio Devices from the Windows drop down menu in Audio MIDI Setup.
 
-(update)
-![multi-output3](https://user-images.githubusercontent.com/7818811/138993517-9def486d-0307-41b1-a718-cc9f65285fab.png)
+![show audio midi](https://user-images.githubusercontent.com/7818811/139167960-84e56411-e325-4199-9426-ff6a2a2b3e97.png)
 
 If you already see Muse Multi-Output in the list, skip to step 3. Configure Muse Multi-Output
 
 If you don't see Muse Multi-Output in the list already, create a Multi-Output device by clicking the + icon at the bottom left of the window, then select Create Multi-Output Device.
 
-![multi-output4](https://user-images.githubusercontent.com/7818811/138998695-1eb63508-772a-4401-b207-9cf13801859c.png)
+![create multi output}(https://user-images.githubusercontent.com/7818811/139167953-32362ba0-3b7c-40ee-a65b-6750172a67c0.png)
 
 Once created, double click the name to rename it to "Muse Multi-Output"
 
@@ -41,11 +40,11 @@ To properly configure Muse Multi-Output, it's important to follow these directio
 
 In the end, the Muse Multi-Output device should look like this:
 
-![multi-output final](https://user-images.githubusercontent.com/7818811/138998673-559b27ee-0e1f-4362-ba44-51a140b1d8f8.png)
+![multi-output-configured](https://user-images.githubusercontent.com/7818811/139167935-64a9eea4-2e48-4833-9977-30be78ef2346.png)
 
 NOTE: If you do NOT intend on playing audio through the computer's built-in output, click the built-in output from the list on the left, and select "Mute" on this device. Otherwise, audio will also play from your built-in speakers.
 
-![multi-output6](https://user-images.githubusercontent.com/7818811/138998703-d12b2b44-8e10-4662-b3fd-6f9640c5efdb.png)
+![mute speakers](https://user-images.githubusercontent.com/7818811/139167948-20688271-a7c6-4a1f-88c5-b4f5a67e34f8.png)
 
 
 4\. Disable Local Loopback in Muse Audio Settings
