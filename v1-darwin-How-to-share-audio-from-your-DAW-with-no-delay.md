@@ -56,7 +56,7 @@ If you want Muse to automatically configure Local Loopback, open Audio MIDI Setu
 Local Loopback should be DISABLED when using Muse Multi-Output. This will prevent an echo.
 If Muse is automatically configuring Local Loopback, you will see that Local Loopback is DISABLED under Muse Audio Share in the Sidebar input list
 
-![loopback-off-sidebar](https://user-images.githubusercontent.com/7818811/139000580-7f469604-036f-4c4e-a57a-86ae4fef92d8.png)
+![muse-sidebar-loopback-off](https://user-images.githubusercontent.com/7818811/139191453-c60c4e9c-4e0a-4a77-95ac-b27929750109.gif)
 
 If Local Loopback is still enabled, you will need to manually disable it.
 
@@ -66,7 +66,7 @@ To manually enable or disable Local Loopback, open Muse settings, click the Audi
 
 5\. Select Muse Multi-Output as your DAW's audio output 
 
-![DAW1-3](https://user-images.githubusercontent.com/7818811/138992838-b9f594ba-8f90-41d2-91af-fa7844780615.gif)
+![muse-daw-2](https://user-images.githubusercontent.com/7818811/139191445-27c032b0-930a-49c7-8087-a8e52bb63f77.gif)
 
 
 Now everyone in the session should be able to hear your DAW, and you won’t hear an echo or playback delay
