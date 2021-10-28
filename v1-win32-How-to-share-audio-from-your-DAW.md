@@ -8,6 +8,6 @@
 
 3\. Select CABLE Input (VB-Audio Virtual Cable) as your DAW’s audio output
 
-![muse-windows-share-daw-audio](https://user-images.githubusercontent.com/7818811/139191460-24c0eef7-6864-49b7-b9c1-294cabf5bc6c.gif)
+![muse-windows-share-daw-audio](https://user-images.githubusercontent.com/7818811/139195542-ed38a20e-ee1d-479a-967c-bac1fe000812.gif)
 
 Now that you’re properly set up you should be able to share audio from anywhere on your computer with the session
