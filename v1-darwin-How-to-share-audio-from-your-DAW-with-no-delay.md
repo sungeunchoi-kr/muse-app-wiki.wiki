@@ -67,7 +67,7 @@ To manually enable or disable Local Loopback, open Muse settings, click the Audi
 
 5\. Select Muse Multi-Output as your DAW's audio output 
 
-![muse-daw-2](https://user-images.githubusercontent.com/7818811/139191445-27c032b0-930a-49c7-8087-a8e52bb63f77.gif)
+![muse-daw-2](https://user-images.githubusercontent.com/7818811/139195540-389dfe9b-95dd-4eca-ab76-c1d9e2df15f3.gif)
 
 
 Now everyone in the session should be able to hear your DAW, and you won’t hear an echo or playback delay
