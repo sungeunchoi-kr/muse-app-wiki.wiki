@@ -8,7 +8,7 @@ Once properly shared, you will see Muse Audio Share in the Sidebar input list
 
 2. Set Muse Audio Share as your DAW's audio output (Cubase users can follow the Cubase tutorial here)
 
-![daw-output](https://user-images.githubusercontent.com/7818811/138990988-bfcc1ffb-ba4e-4cb8-95e7-284ab5ba920d.gif) 
+![muse-daw-1](https://user-images.githubusercontent.com/7818811/139191449-6788a2aa-5e9f-4ece-9bc6-a5b00fbd65f2.gif)
 
 
 NOTE: when using Muse Audio Share, Local Loopback should be ENABLED so that you can also hear the audio. Local Loopback should only be disabled when using Muse Multi-Output.
