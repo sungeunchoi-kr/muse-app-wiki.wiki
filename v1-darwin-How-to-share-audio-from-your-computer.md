@@ -11,7 +11,7 @@ Once properly shared, you will see Muse Audio Share in the Sidebar input list.
 
 You can do this in your computer's audio settings or by clicking the speaker icon at the top right of your desktop
 
-share audio gif
+![muse-share-daw-audio](https://user-images.githubusercontent.com/7818811/139191452-787b46ca-952c-45c6-a7ee-5dcc2eba833c.gif)
 
 
 NOTE: when using Muse Audio Share, Local Loopback should be ENABLED so that you can also hear the audio. Local Loopback should only be disabled when using Muse Multi-Output.
