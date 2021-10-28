@@ -24,7 +24,7 @@ If you already see Muse Multi-Output in the list, skip to step 3. Configure Muse
 
 If you don't see Muse Multi-Output in the list already, create a Multi-Output device by clicking the + icon at the bottom left of the window, then select Create Multi-Output Device.
 
-![create multi output}(https://user-images.githubusercontent.com/7818811/139167953-32362ba0-3b7c-40ee-a65b-6750172a67c0.png)
+![create multi output](https://user-images.githubusercontent.com/7818811/139167953-32362ba0-3b7c-40ee-a65b-6750172a67c0.png)
 
 Once created, double click the name to rename it to "Muse Multi-Output"
 
