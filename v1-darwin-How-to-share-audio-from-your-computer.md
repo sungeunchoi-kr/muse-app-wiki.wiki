@@ -5,7 +5,7 @@
 Once properly shared, you will see Muse Audio Share in the Sidebar input list.
 
 
-![01-muse-settings-overview](https://user-images.githubusercontent.com/7818811/138990684-659be76e-b2c1-4074-8dcd-2acdad707203.png)
+![muse-sidebar-loopback-on](https://user-images.githubusercontent.com/7818811/139191456-d3b45078-4e17-4cac-aa7d-3ab0ad7ffe5d.gif)
 
 2\. Set Muse Audio Share as your computer's audio output.
 
