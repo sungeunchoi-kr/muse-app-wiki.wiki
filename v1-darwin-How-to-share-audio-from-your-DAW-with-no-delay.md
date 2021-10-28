@@ -16,7 +16,7 @@ Open Audio MIDI Setup by clicking the link below or by navigating to the app in 
 
 ![multi-output1-2](https://user-images.githubusercontent.com/7818811/138992897-22e45526-0b89-44d6-ac9b-4d33e4020506.gif)
 
-If you don't see the list of audio devices, open the Audio Devices window and select Show Audio Devices from the Windows drop down menu in Audio MIDI Setup.
+If you don't see the list of audio devices, open the Audio Devices window and select Show Audio Devices from the Window drop down menu in Audio MIDI Setup.
 
 ![show audio midi](https://user-images.githubusercontent.com/7818811/139167960-84e56411-e325-4199-9426-ff6a2a2b3e97.png)
 
