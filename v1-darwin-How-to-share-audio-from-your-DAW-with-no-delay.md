@@ -71,3 +71,5 @@ To manually enable or disable Local Loopback, open Muse settings, click the Audi
 
 
 Now everyone in the session should be able to hear your DAW, and you won’t hear an echo or playback delay
+
+Need more help? [Contact us!](https://www.musesessions.co/contact)
