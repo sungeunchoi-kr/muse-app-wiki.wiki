@@ -8,4 +8,6 @@
 
 ![muse-windows-share-daw-audio](https://user-images.githubusercontent.com/7818811/139195542-ed38a20e-ee1d-479a-967c-bac1fe000812.gif)
 
-Now that you’re properly set up you should be able to share audio from anywhere on your computer with the session
+Now that you’re properly set up you should be able to share audio from anywhere on your computer with the session.
+
+Need more help? [Contact us!](https://www.musesessions.co/contact)
