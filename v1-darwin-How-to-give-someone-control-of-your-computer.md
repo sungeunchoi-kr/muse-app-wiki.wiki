@@ -6,7 +6,7 @@ Once properly shared, you will see the Screen Share Toolbar at the top of the sc
 
 ![muse-screenshare-1](https://user-images.githubusercontent.com/7818811/142288383-fcfd0f73-c7ea-4237-9efa-642d60d37bd0.png)
 
-2\. The remote user can click your shared screen video and then click "request control" in the popup. They can also click the 3 dots on your camera feed and "request control" from there.
+2\. The remote user can click your shared video and then click "request control" in the popup. They can also click the 3 dots on your camera feed and "request control" from there.
 
 ![muse-screenshare-1-gif](https://user-images.githubusercontent.com/7818811/142292288-973d71ce-c200-4fb4-bf21-894892b17291.gif)
 
