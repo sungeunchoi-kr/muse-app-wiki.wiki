@@ -10,7 +10,7 @@
 
 ![mackie-logic-3](https://user-images.githubusercontent.com/7818811/142294495-7eab1dd6-43c4-4341-a091-a4db36fde044.png)
 
-4\. Select the Mackie Control device you just created, and set the Output port to "All" and the Input port to "Muse DAW Controller"
+4\. Select the Mackie Control device you just created, and set the Output port to "All" and the Input port to "Muse DAW Controller." If you are unable to change the Output port to "All", the default value should still work.
 
 ![mackie-logic-4](https://user-images.githubusercontent.com/7818811/142294501-05e6e74e-8ebf-4dc7-93d8-db9396f0ca29.png)
 
