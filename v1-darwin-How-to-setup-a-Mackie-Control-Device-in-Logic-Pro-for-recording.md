@@ -27,3 +27,5 @@
 ![mackie-logic-7](https://user-images.githubusercontent.com/7818811/142294516-a3d79c12-50b3-4bd2-8005-c1348cb9b904.png)
 
 8\. Repeat steps 6 and 7 for "Stop" instead of "Record" 
+
+Need more help? [Contact us!](https://www.musesessions.co/contact)
