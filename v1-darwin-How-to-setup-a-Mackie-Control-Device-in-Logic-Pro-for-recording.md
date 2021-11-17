@@ -14,7 +14,7 @@
 
 ![mackie-logic-4](https://user-images.githubusercontent.com/7818811/142294501-05e6e74e-8ebf-4dc7-93d8-db9396f0ca29.png)
 
-5\. After that just make sure key repeat isn't enabled on the global commands. Open Logic Pro menu, select "Key Commands" and then "Edit"
+5\. After that just make sure key repeat is NOT enabled on the global commands. Open Logic Pro menu, select "Key Commands" and then "Edit"
 
 ![mackie-logic-5](https://user-images.githubusercontent.com/7818811/142294507-d7982e2d-62e8-43bb-a128-21c6f50a9489.png)
 
