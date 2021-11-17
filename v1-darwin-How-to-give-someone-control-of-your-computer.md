@@ -10,7 +10,7 @@ Once properly shared, you will see the Screen Share Toolbar at the top of the sc
 
 ![muse-screenshare-1-gif](https://user-images.githubusercontent.com/7818811/142292288-973d71ce-c200-4fb4-bf21-894892b17291.gif)
 
-3\. Once the remote user requests control, you can give them access by clicking "give control." 
+3\. Once the remote user requests control, you can give them access by clicking "allow" 
 
 ![muse-screenshare-2-gif](https://user-images.githubusercontent.com/7818811/142292271-451b375a-1154-4b50-b2be-4c752d85c540.gif)
 
