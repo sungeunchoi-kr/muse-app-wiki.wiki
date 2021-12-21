@@ -1,4 +1,5 @@
-### 1. Select Muse Audio Share (System Audio) below or from Muse’s Overview or Audio settings.
+### 1. Select Muse Audio Share
+Select Muse Audio Share (System Audio) below or from Muse’s Overview or Audio settings.
 
 !!MuseSystemAudioDeviceButton
 
