@@ -10,7 +10,7 @@ If you added the Muse Plugin to the master track but Muse DAW Bridge doesn't sho
 
 ![muse-daw-bridge-on](https://user-images.githubusercontent.com/7818811/149384142-a6ab17b6-2ace-4a29-a266-a2c5aa2d82c0.png)
 
-NOTE: The Muse Plugin is only available in VST3 and AU. In order to use the plugin, your DAW needs to be compatible with VST3 or AU. The plugin is installed in Library > Audio > Plug-Ins > Components.
+NOTE: The Muse Plugin is only available in VST3 and AU. In order to use the plugin, your DAW needs to be compatible with VST3 or AU. The plugin is installed in Library/Audio/Plug-Ins/Components
 
 
 Need more help? [Contact us!](https://www.musesessions.co/contact)
