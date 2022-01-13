@@ -1,3 +1,5 @@
+If your DAW isn't compatible with the Muse Plugin, you can use Muse Audio Share or a Multi-Output device to share audio from your DAW.
+
 1\. Select Muse Audio Share (System Audio) below or from Muse’s Overview or Audio settings. 
 
 !!MuseSystemAudioDeviceButton
