@@ -1,4 +1,6 @@
-1\. Add the Muse Plugin to the master track in your DAW 
+1\. Download an audio driver like [VB-Cable Virtual Audio Device](https://download.vb-audio.com/Download_CABLE/VBCABLE_Driver_Pack43.zip)
+
+2\. Once installed, restart Muse, then add the Muse Plugin to the master track in your DAW 
 
 ![muse-plugin-tutorial-windows](https://user-images.githubusercontent.com/7818811/149389380-77b9621e-fd0e-4416-b138-921df7cb1b9f.gif)
 
