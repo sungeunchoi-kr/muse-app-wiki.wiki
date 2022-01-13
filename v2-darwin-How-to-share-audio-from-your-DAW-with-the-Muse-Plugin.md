@@ -1,8 +1,6 @@
 1\. Add the Muse Plugin to the master track in your DAW 
 
-(gif show logic label, how to add, ableton, cubase, fl studio, garageband)
-
-![muse-daw-1](https://user-images.githubusercontent.com/7818811/139195538-1300d77b-805a-459a-b324-9e1552346260.gif)
+![muse-plugin-tutorial](https://user-images.githubusercontent.com/7818811/149382725-cf40ef20-7294-4b1c-931f-58d562318bbf.gif)
 
 Once properly shared, you will see Muse DAW Bridge in the Sidebar input list
 
