@@ -2,7 +2,9 @@ If your DAW is compatible with VST3 plugins you can easily share DAW audio with 
 
 1\. Download an audio driver like [VB-Cable Virtual Audio Device](https://download.vb-audio.com/Download_CABLE/VBCABLE_Driver_Pack43.zip)
 
-2\. Once installed, restart Muse, then 
+2\. Once installed, restart Muse, and Select CABLE Output (VB-Audio Virtual Cable) below or from Muse’s Overview or Audio settings.
+
+!!MuseSystemAudioDeviceButton
 
 3\. Turn off local loopback in Muse's Audio Settings
 
@@ -12,7 +14,7 @@ If your DAW is compatible with VST3 plugins you can easily share DAW audio with 
 
 ![muse-plugin-tutorial-windows](https://user-images.githubusercontent.com/7818811/149389380-77b9621e-fd0e-4416-b138-921df7cb1b9f.gif)
 
-Once properly shared, audio will pass through CABLE Output in the Sidebar input list
+Once properly shared, audio will pass through CABLE Output in the Sidebar input list.
 
 ![muse-daw-bridge-tutorial](https://user-images.githubusercontent.com/7818811/149384153-0513c7ae-7083-4582-89d5-d4c65eb5ca51.gif)
 
