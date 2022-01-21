@@ -1,3 +1,5 @@
+If your DAW is compatible with VST3 plugins you can easily share DAW audio with the Muse Plugin.
+
 1\. Download an audio driver like [VB-Cable Virtual Audio Device](https://download.vb-audio.com/Download_CABLE/VBCABLE_Driver_Pack43.zip)
 
 2\. Once installed, restart Muse, then turn off local loopback in Muse's Audio Settings
