@@ -1,0 +1,17 @@
+There can be a few reasons why you hear an echo when using Muse.
+
+## 1\. Hearing an echo from the microphone
+
+You or another user in the session might be sharing HQ audio from the microphone. When you do share HQ audio, echo cancellation is disabled from the device.
+
+To remove the echo, turn HQ audio OFF for the microphone. You can do this in Muse's Audio Settings or by clicking the HQ button next to your device until it turns grey.
+
+[gif for HQ off/ HQ toggle click]
+
+Alternatively, you can use talkback (push-to-talk) to mute your microphone until you press the trigger key.
+
+[img for push to talk]
+
+- Hearing an echo when sharing DAW Audio
+    - In some cases you might hear an echo from Muse Audio Share. This can happen when using a multi-output device or if you have a custom audio routing structure.
+    - To remove the echo, turn local loopback OFF for Muse Audio Share
