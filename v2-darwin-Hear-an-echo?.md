@@ -21,3 +21,5 @@ To remove the echo, turn Local Loopback OFF for Muse Audio Share.
 You can do this in Muse's Audio Settings or by clicking the LB button next to your device until it turns grey.
 
 [gif for LB off/ LB toggle click]
+
+Need more help? [Contact us!](https://www.musesessions.co/contact)
