@@ -15,4 +15,4 @@ You can open Audio MIDI Setup by clicking the link below or by navigating to the
 [audio midi pic - daw bridge] 
 
 
-Need more help? Contact us!
+Need more help? [Contact us!](https://www.musesessions.co/contact)
