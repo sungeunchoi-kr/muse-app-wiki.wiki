@@ -5,7 +5,7 @@ There can be a few reasons why you can’t hear audio from Muse Audio Share.
 Make sure Local Loopback is ENABLED for Muse Audio Share.
 You can do this in Muse's Audio Settings or by clicking the LB button next to your device so it highlights yellow.
 
-[gif for LB ON/ LB toggle click]
+![LOOPBACK-ON](https://user-images.githubusercontent.com/7818811/152443181-16853f34-46f4-4c49-8c63-b02531be1412.gif)
 
 ## 2\. No one can hear audio from Muse Audio Share (dropdown)
 
