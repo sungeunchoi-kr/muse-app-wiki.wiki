@@ -3,6 +3,6 @@ By default, Muse shares channels 1 & 2 in stereo from multi-channel devices such
 
 To fix the problem, go to Muse's Audio Settings and switch the device to MONO.
 
-[mono pic]
+<img width="1012" alt="MONO" src="https://user-images.githubusercontent.com/7818811/152437376-f6ed80f9-1e54-4ee5-8bdf-7aeafe193831.png">
 
 Need more help? [Contact us!](https://www.musesessions.co/contact)
