@@ -15,7 +15,7 @@ You can do this in Muse's Audio Settings or by clicking the LB button next to yo
 
 You or another user in the session might be sharing HQ audio from the microphone. When you share HQ audio, echo cancellation is disabled from the device.
 
-To remove the echo, turn HQ audio OFF for the microphone. You can do this in Muse's Audio Settings or by clicking the HQ button next to your device until it turns grey.
+To remove the echo, turn HQ audio OFF for the microphone. You can do this in Muse's Audio Settings or by clicking the HQ button next to your device so it turns grey.
 
 [gif for HQ off/ HQ toggle click]
 
