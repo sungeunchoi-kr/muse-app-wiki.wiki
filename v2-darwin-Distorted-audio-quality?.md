@@ -5,6 +5,6 @@ If your internet connection is stable but your computer is running slower than n
 
 If the speed of your computer and internet are normal, try to change the quality of your device to HQ. You can do this in Muse's Audio Settings or by clicking the HQ button next to your device so it highlights yellow.
 
-[gif for HQ on/ HQ toggle click]
+![HQ-ON](https://user-images.githubusercontent.com/7818811/152444160-5ed3a939-6f4a-4678-b5b4-70d7c5a41c35.gif)
 
 Need more help? [Contact us!](https://www.musesessions.co/contact)
