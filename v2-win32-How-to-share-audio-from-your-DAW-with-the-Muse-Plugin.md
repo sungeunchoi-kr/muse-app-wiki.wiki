@@ -6,7 +6,7 @@ If your DAW is compatible with VST3 plugins you can easily share DAW audio with 
 
 !!MuseSystemAudioDeviceButton
 
-3\. Turn local loopback OFF in Muse's Audio Settings or by clicking "LB" in the sidebar until it turns grey 
+3\. Turn local loopback OFF in Muse's Audio Settings or by clicking "LB" in the sidebar so it turns grey 
 
 ![plugin2 (1)](https://user-images.githubusercontent.com/7818811/152046837-013d8118-b902-415d-818f-4b954e626a69.png)
 ![plugin-zoom-windows](https://user-images.githubusercontent.com/7818811/152046803-8b6686b6-c0c5-4e47-a4b5-2dd551326b63.gif)
