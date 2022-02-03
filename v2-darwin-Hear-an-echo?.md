@@ -6,7 +6,7 @@ In some cases you might hear an echo coming from Muse Audio Share.
 This can happen when using a multi-output device or if you have a custom audio routing setup.
 
 To remove the echo, turn Local Loopback OFF for Muse Audio Share.
-You can do this in Muse's Audio Settings or by clicking the LB button next to your device until it turns grey.
+You can do this in Muse's Audio Settings or by clicking the LB button next to your device so it turns grey.
 
 [gif for LB off/ LB toggle click]
 
