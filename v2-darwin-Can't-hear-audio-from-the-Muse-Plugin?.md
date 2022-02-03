@@ -13,3 +13,6 @@ You can open Audio MIDI Setup by clicking the link below or by navigating to the
 !!MacAudioMidiSetup
 
 [audio midi pic - daw bridge] 
+
+
+Need more help? Contact us!
