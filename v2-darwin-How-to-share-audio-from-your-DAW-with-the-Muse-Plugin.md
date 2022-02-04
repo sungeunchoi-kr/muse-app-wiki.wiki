@@ -1,4 +1,5 @@
 If your DAW is compatible with VST3 or AU plugins, you can easily share DAW audio with the Muse Plugin.
+Just add the plugin to the Master track in your DAW and Muse takes care of the rest.
 
 1\. Add the Muse Plugin to the master track in your DAW 
 
