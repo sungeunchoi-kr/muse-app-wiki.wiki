@@ -16,7 +16,7 @@ If your DAW is compatible with VST3 plugins you can easily share DAW audio with 
 
 Once properly shared, audio will pass through CABLE Output in the Sidebar input list.
 
-![plugin3 (2)](https://user-images.githubusercontent.com/7818811/152047526-b2242cf5-b815-47ca-8d5f-e89ce1577515.png)
+![cable sidebar](https://user-images.githubusercontent.com/7818811/152461021-f7750fc3-744b-4f53-a927-4175df8b012a.png)
 
 NOTE: The Muse Plugin is only available in VST3 on Windows. In order to use the plugin, your DAW needs to be compatible with VST3. The plugin is installed in "C:\Program Files\Common Files\VST3".
 
