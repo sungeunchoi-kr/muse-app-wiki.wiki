@@ -2,7 +2,7 @@ If your DAW is compatible with VST3 or AU plugins, you can easily share DAW audi
 
 1\. Add the Muse Plugin to the master track in your DAW 
 
-![muse-plugin-tutorial](https://user-images.githubusercontent.com/7818811/149384168-5e865b89-3a75-4268-9d32-a0ddd4e6a69f.gif)
+![updated-muse-plugin-tutorial-combo](https://user-images.githubusercontent.com/7818811/152599295-9994f60d-b403-4aaa-930c-839a1d694b24.gif)
 
 Once properly shared, you will see Muse DAW Bridge in the Sidebar input list
 
