@@ -12,7 +12,7 @@ If your DAW is compatible with VST3 plugins you can easily share DAW audio with 
 
 4\. Add the Muse Plugin to the master track in your DAW 
 
-![muse-plugin-tutorial-windows](https://user-images.githubusercontent.com/7818811/149389380-77b9621e-fd0e-4416-b138-921df7cb1b9f.gif)
+![updated-windows-muse-plugin-tutorial-combo](https://user-images.githubusercontent.com/7818811/152599446-d6bd31ed-19a1-48ac-8c71-1c7564654d26.gif)
 
 Once properly shared, audio will pass through CABLE Output in the Sidebar input list.
 
