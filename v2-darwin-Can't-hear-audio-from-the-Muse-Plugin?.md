@@ -12,7 +12,7 @@ You can open Audio MIDI Setup by clicking the link below or by navigating to the
 
 !!MacAudioMidiSetup
 
-<img width="828" alt="MUSE DAW BRIDGE AUDIO MIDI" src="https://user-images.githubusercontent.com/7818811/152437383-2e48ee63-b73b-4287-9b33-2a441d1444b8.png">
+![MUSE DAW BRIDGE AUDIO MIDI](https://user-images.githubusercontent.com/7818811/152437383-2e48ee63-b73b-4287-9b33-2a441d1444b8.png)
 
 
 Need more help? [Contact us!](https://www.musesessions.co/contact)
