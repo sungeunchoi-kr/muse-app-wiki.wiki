@@ -1,4 +1,4 @@
-There can be a few reasons why you can’t hear audio from Muse Audio Share.
+There can be a few reasons why you don’t hear audio from Muse Audio Share.
 
 ## 1\. Others can hear audio from Muse Audio Share but I can't hear it myself (dropdown)
 
