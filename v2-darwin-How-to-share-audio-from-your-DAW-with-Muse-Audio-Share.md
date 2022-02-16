@@ -1,4 +1,5 @@
-If your DAW isn't compatible with the Muse Plugin, you can use Muse Audio Share or a Multi-Output device to share audio from your DAW.
+If your DAW isn't compatible with the Muse Plugin, you can use Muse Audio Share to share audio from your DAW.
+Using Muse Audio Share requires less setup, but you might hear a slight playback delay. To share audio without a delay, use a Multi-Output device.
 
 1\. Select Muse Audio Share (System Audio) below or from Muse’s Overview or Audio settings. 
 
@@ -13,10 +14,8 @@ Once properly shared, you will see Muse Audio Share in the Sidebar input list
 ![muse-daw-1](https://user-images.githubusercontent.com/7818811/139195538-1300d77b-805a-459a-b324-9e1552346260.gif)
 
 
-NOTE: when using Muse Audio Share, Local Loopback should be ENABLED so that you can also hear the audio. Local Loopback should only be disabled when using Muse Multi-Output.
+NOTE: when using Muse Audio Share, Local Loopback should be ENABLED so that you can also hear the audio. You can do this in Muse's Audio Settings or by clicking the LB button next to your device so it highlights yellow.
 
-To manually enable or disable Local Loopback, open Muse settings, click the Audio tab, click “disable automatic loopback management” and click the switch next to Muse Audio Share to toggle loopback on or off 
-
-![loopback](https://user-images.githubusercontent.com/7818811/138991820-7c99c3fa-2ca3-4348-9292-c626123e2794.png)
+![LOOPBACK-ON](https://user-images.githubusercontent.com/7818811/152443181-16853f34-46f4-4c49-8c63-b02531be1412.gif)
 
 Need more help? [Contact us!](https://www.musesessions.co/contact)
