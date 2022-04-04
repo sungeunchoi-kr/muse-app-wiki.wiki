@@ -2,7 +2,8 @@ Additional setup is required before you can record audio directly into your DAW.
 
 1\. Create a Mackie Control Surface device in your DAW 
 
-(gif - or should we just embed the youtube tutorial at the exact spot)
+[![youtube-thumbnail](https://user-images.githubusercontent.com/7818811/161650064-e1443113-8c13-4790-b7cd-8cf745053946.png)](https://www.youtube.com/watch?v=8EnY17wy3Vg&t=152s)
+
 
 Set Muse DAW Controller as the input for the control surface, and enable the device to be used in your DAW. Once properly setup, Muse will use this device to start the recording process in your DAW when you start recording on Muse.
 
