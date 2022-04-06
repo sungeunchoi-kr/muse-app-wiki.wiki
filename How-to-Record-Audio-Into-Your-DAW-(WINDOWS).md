@@ -14,3 +14,5 @@ You can also change the recording settings in [Audio Settings](this-should-open-
 
 NOTE: Right now there is no way to record audio directly into your DAW on Windows. We are working to improve the app and you can expect to see this feature available soon.
 
+
+Need more help? [Contact us!](https://www.musesessions.co/contact)
