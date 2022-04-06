@@ -12,3 +12,7 @@ TO RECEIVE MIDI INTO YOUR DAW: Download a third party MIDI Port such as LOOPMIDI
 
 ?????? provide solution???
 NOTE: On windows when you share a MIDI device with Muse, you won't be able to use that MIDI device in another app such as your DAW. We're working on improving this, but for now you can use LOOPMIDI to select your MIDI device as an input for LOOPMIDI#2, then in Muse select LOOPMIDI#2 as the MIDI input. Now in your DAW you can also select loopmidi#2???
+
+
+
+Need more help? [Contact us!](https://www.musesessions.co/contact)
