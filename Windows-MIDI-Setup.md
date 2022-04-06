@@ -19,7 +19,7 @@ NOTE: Windows only allows one app to control an input at a time. When you share 
 
 Setting up MIDI on Mac is simple. 
 
-To send MIDI: Select the MIDI Device you want to share as an input in Muse's MIDI Settings.
-To receive MIDI into your DAW: Make sure Muse MIDI Output is enabled in the DAW. You can do this in your DAW's MIDI settings.
+To send MIDI, select the MIDI Device you want to share as an input in Muse's MIDI Settings.
+To receive MIDI into your DAW, make sure Muse MIDI Output is enabled in the DAW. You can do this in your DAW's MIDI settings.
 
 Need more help? [Contact us!](https://www.musesessions.co/contact)
