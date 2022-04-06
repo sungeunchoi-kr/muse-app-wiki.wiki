@@ -10,7 +10,7 @@ Once installed, select loopMIDI Port 1 as the MIDI output in Muse's MIDI Setting
 
 In your DAW, select loopMIDI Port 1 as the MIDI input device. Now when someone shares a MIDI device with Muse and plays, MIDI data will pass through loopMIDI Port 1 and into your DAW.
 
-![windows midi 5](https://user-images.githubusercontent.com/7818811/162091380-bf97b2bd-70a9-43c3-ac9b-78b0092b08cf.png)
+![windows midi 6](https://user-images.githubusercontent.com/7818811/162092452-aaba9410-fcf4-4033-bbe1-3b05295c34f0.png)
 
 
 
