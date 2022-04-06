@@ -4,7 +4,7 @@ To send MIDI to everyone in the session, select the MIDI Device you want to shar
 
 To receive MIDI from Muse into your DAW, you'll need to download a third party MIDI Port such as [LoopMIDI](https://www.tobias-erichsen.de/software/loopmidi.html) which you can download from their website for free. 
 
-Once installed, select loopMIDI Port 1 as the MIDI output in Muse's MIDI Settings. Now all MIDI coming from Muse will pass through this loopMIDI Port 1. 
+Once installed, select loopMIDI Port 1 as the MIDI output in Muse's MIDI Settings. Now all MIDI coming from Muse will pass through loopMIDI Port 1. 
 
 ![windows midi 4](https://user-images.githubusercontent.com/7818811/162091677-6f88be0e-ec0f-4f6f-be2b-7b385128c0a2.png)
 
