@@ -1,4 +1,4 @@
-You can easily communicate and share files through the chat box. You can drag files to the chat box and into your DAW. Some DAWs like Ableton let you drag files from the daw directly into the chat box. 
+You can easily communicate and share files through the chat box. You can drag files to the chat box and into your DAW. Some DAWs like Ableton let you drag files from the DAW directly into the chat box. 
 
 
 ![slide7](https://user-images.githubusercontent.com/7818811/164091650-d2c8f365-2f47-4985-bd20-ed804309292a.gif)
