@@ -1,13 +1,12 @@
 You can easily communicate and share files through the chat box. You can drag files to the chat box and into your DAW. Some daws like ableton let you drag files from the daw directly into the chat box. 
 
 
-
-[fileshare](https://user-images.githubusercontent.com/7818811/164089384-62207160-79da-4e56-8c07-58eda77097fa.mp4)
-
+![slide7](https://user-images.githubusercontent.com/7818811/164091650-d2c8f365-2f47-4985-bd20-ed804309292a.gif)
 
 
-Every user has XX file limit. You can delete files at any time by clicking the red X at the top right of the file. Files will be deleted automatically after Xx 
+Every session has a 10GB file limit. You can delete files at any time by clicking the red X at the top right of the file.
 
-(pic)
+![delete-file](https://user-images.githubusercontent.com/7818811/164092547-0ccd59cb-c662-438f-ab0e-49fa70bfe5d5.png)
+
 
 Need more help? [Contact us!](https://www.musesessions.co/contact)
