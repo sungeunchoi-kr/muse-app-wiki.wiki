@@ -10,7 +10,8 @@ When simple recording is enabled, audio will pass from the recorded device to Mu
 
 2\. Start recording the shared device in Muse
 
-(gif showing amal record)
+![start-recording](https://user-images.githubusercontent.com/7818811/182964305-a1cb6c90-b6a8-481c-af1a-4319c0a4632b.gif)
+
 
 3\. Manually start the recording process in your DAW
 
