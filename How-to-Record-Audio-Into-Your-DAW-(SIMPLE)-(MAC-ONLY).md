@@ -16,7 +16,8 @@ When simple recording is enabled, audio will pass from the recorded device to Mu
 
 3\. Manually start the recording process in your DAW
 
-(screenshot showing recording process begin)
+![record-in-daw](https://user-images.githubusercontent.com/7818811/182988698-4d430c4a-94c5-4202-b2b7-d2b89b95eeda.gif)
+
 
 If you're sharing DAW audio with the Muse Plugin, collaborators will hear your audio and record through Muse Recording.
 
