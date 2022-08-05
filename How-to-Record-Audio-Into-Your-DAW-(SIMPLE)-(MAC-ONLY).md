@@ -1,6 +1,6 @@
 By default, Muse saves recorded audio to a file on your computer. You can enable real-time DAW recording in [Recording Settings](this-should-open-recording-settings)
 
-When simple recording is enabled, audio will pass from the recorded device to Muse Recording when you begin the recording process. There is no additional setup but there will be a delay in the recording.
+When simple recording is enabled, recorded audio will pass through Muse Recording when you begin the recording process. There is no additional setup but there will be a delay in the recording.
 
 <img alt="Screen Shot 2022-08-04 at 3 40 55 PM" src="https://user-images.githubusercontent.com/7818811/182964927-c745d2a7-d808-4c8c-9f33-f13efcd0201f.png">
 
