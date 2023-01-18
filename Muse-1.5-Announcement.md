@@ -1,7 +1,7 @@
 ![h1](https://user-images.githubusercontent.com/7818811/212832507-277ffa1c-b9ff-4cef-b35b-63ae23762203.png)
 
 
-We’ve been hard at work the past few months, and we’re excited to finally release [Muse version 1.5](https://musesesions.co/download)! 
+We’ve been hard at work the past few months, and we’re excited to finally release [Muse version 1.5](https://musesessions.co/download)! 
 
 Muse has a whole new look, and now you can collaborate with up to 20 people in your session.
 
