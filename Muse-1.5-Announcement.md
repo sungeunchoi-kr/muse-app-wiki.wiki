@@ -3,7 +3,7 @@
 
 We’ve been hard at work the past few months, and we’re excited to finally release Muse version 1.5! 
 
-Muse has a whole new look, and now you can collaborate with as many people as you want in your session.
+Muse has a whole new look, and now you can collaborate with up to 20 people in your session.
 
 
 ![image module 1](https://user-images.githubusercontent.com/7818811/212832513-beb49cbb-3d14-4b3f-816e-06540fdaf53a.png)
