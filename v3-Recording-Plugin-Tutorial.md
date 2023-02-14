@@ -21,6 +21,7 @@ IMPORTANT NOTE: Windows users will need to use a separate device for recording a
 6. Arm the audio track and enable input monitoring. Now you are ready for recording.
 
 7. Click the "record" button next to a device in Muse to begin passing audio to the plugin. 
+
 IMPORTANT NOTE: Simple Recording MUST be enabled in Muse's recording settings or the Recording Plugin won't work. By default, Muse saves recorded audio to a file. You can turn this off in settings.
 
 8. Begin recording in the DAW
