@@ -53,6 +53,20 @@ IMPORTANT NOTE: Windows users will need to use a separate device for recording a
 
 7. Click the "record" button next to a device in Muse to begin passing audio to the plugin. 
 
+![start-recording](https://user-images.githubusercontent.com/7818811/182964305-a1cb6c90-b6a8-481c-af1a-4319c0a4632b.gif)
+
+
 IMPORTANT NOTE: Simple Recording MUST be enabled in Muse's recording settings or the Recording Plugin won't work. By default, Muse saves recorded audio to a file. You can turn this off in settings.
 
+
+![9](https://user-images.githubusercontent.com/7818811/218692455-9aa0475d-9a25-47a2-ab2d-5fb18f1ba5a2.png)
+
+
 8. Begin recording in the DAW
+
+![record-in-daw](https://user-images.githubusercontent.com/7818811/182988698-4d430c4a-94c5-4202-b2b7-d2b89b95eeda.gif)
+
+
+NOTE: Network conditions can affect the recording. There will be some delay and network blips will also be recorded.
+
+Need more help? [Contact us!](https://www.musesessions.co/contact)
