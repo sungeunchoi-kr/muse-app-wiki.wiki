@@ -42,7 +42,7 @@ IMPORTANT NOTE: Windows users will need to use a separate device for recording a
 5. Create an audio track for recording, and set the input of the audio track to the same bus
 
 
-![6](https://user-images.githubusercontent.com/7818811/218691468-1ec6d28f-46ca-417d-ba2a-4cacd1641f20.png)
+![7](https://user-images.githubusercontent.com/7818811/218692174-71522f40-0383-4d46-b66f-f1a12ac9f032.png)
 
 
 6. Arm the audio track and enable input monitoring. Now you are ready for recording.
