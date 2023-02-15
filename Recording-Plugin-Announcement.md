@@ -13,7 +13,7 @@ Whether you use Mac, Windows, Pro Tools or Ableton, there's a recording method t
 
 <br>
 
-![r2](https://user-images.githubusercontent.com/7818811/218968073-03ba9130-569c-49e6-828f-37964e3dd15e.PNG)
+![r2](https://user-images.githubusercontent.com/7818811/218971340-f9c2b001-599b-4b7c-9b48-a2b6422810f2.PNG)
 
 <br>
 <br>
