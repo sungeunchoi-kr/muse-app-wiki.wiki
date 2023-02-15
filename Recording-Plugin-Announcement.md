@@ -28,4 +28,4 @@ The Muse Recording plugin allows you to record audio into any DAW without changi
 <br>
 <br>
 ‍
-If you use Ableton, Logic Pro, or a DAW that allows you to select separate inputs and outputs, you can record audio through a recording device in your DAW. With simple recording is enabled, recorded audio from Muse will pass through the selected Muse Recording device, which you can select as an input in your DAW.
+If you use Ableton, Logic Pro, or a DAW that allows you to select separate inputs and outputs, you can record audio through a recording device in your DAW. With simple recording enabled, recorded audio from Muse will pass through the selected Muse Recording device, which you can select as an input in your DAW.
