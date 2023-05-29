@@ -3,7 +3,7 @@ We're excited to introduce Spark, Muse’s new AI-powered plugin!
 A chord trigger with infinite possibilities. You can ask for chords in any style you want, and Spark will generate them to be used in your DAW. 
 
 
-![spark]("https://github.com/sungeunchoi-kr/muse-app-wiki/assets/7818811/6bad58ff-a04f-40dc-ad23-7e0caaf06945)
+![spark](https://github.com/sungeunchoi-kr/muse-app-wiki/assets/7818811/6bad58ff-a04f-40dc-ad23-7e0caaf06945)
 
 
 
