@@ -1,4 +1,10 @@
-We're excited to introduce Spark, Muse’s new AI-powered plugin!
+Hey there,
+
+The time has finally come that we need to start charging for our service, but don’t fret! We heard your feedback and want to take care of you.
+
+If you’re seeing this, you’ve been identified as a top 10% active user, and we want to give you an exclusive opportunity to buy Muse and all of our updates for life.
+
+Like most other platforms we plan to rollout monthly and yearly subscriptions, but for you, we’re offering a lifetime license and unlimited updates for $250 (limited to 100 licenses). We will release paid plans in May, after which the free version of Muse will be limited.
 
 A chord trigger with infinite possibilities. You can ask for chords in any style you want, and Spark will generate them to be used in your DAW. 
 
