@@ -4,7 +4,7 @@ The time has finally come that we need to start charging for our service, but do
 
 Like most other platforms we plan to rollout monthly and yearly subscriptions, but for you, we’re offering a lifetime license with updates and additional perks for $250 (limited to 100 licenses). We will release paid plans in May, after which the free version of Muse will be limited.
 
-To buy or read more about the Lifetime Member perks, visit https://www.musesessions.co/muse-lifetime-plan
+To buy or read more about the Lifetime Member perks, visit [https://www.musesessions.co/muse-lifetime-plan](https://www.musesessions.co/muse-lifetime-plan)
 
 Here's what you get as one of our earliest supporters:
 
@@ -19,4 +19,4 @@ To give you an idea of what’s to come, here are the other plans releasing in M
 ![unnamed](https://github.com/sungeunchoi-kr/muse-app-wiki/assets/7818811/21e32b8a-c277-4654-add5-da1e5526dc28)
 
 
-Thanks again for your continued support. To claim your lifetime license, visit https://www.musesessions.co/muse-lifetime-plan
+Thanks again for your continued support. To claim your lifetime license, visit [https://www.musesessions.co/muse-lifetime-plan](https://www.musesessions.co/muse-lifetime-plan)
