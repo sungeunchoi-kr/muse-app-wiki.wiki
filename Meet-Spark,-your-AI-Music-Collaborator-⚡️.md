@@ -24,4 +24,4 @@ Our goal is to simplify music creation across the world by providing music creat
 
 As a thank you to our existing users, when you download Spark you’ll be given 40 credits to generate 40 different chord banks! You can also refer friends to get even more credits to spark new ideas. 
 
-Download now at https://musesessions.co/spark
+Download now at ![https://musesessions.co/spark](https://musesessions.co/spark)
