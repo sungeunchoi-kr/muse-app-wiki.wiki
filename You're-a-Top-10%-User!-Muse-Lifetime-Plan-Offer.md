@@ -8,10 +8,11 @@ To buy or read more about the Lifetime Member perks, visit [https://www.musesess
 
 Here's what you get as one of our earliest supporters:
 
-![unnamed(1)](https://github.com/sungeunchoi-kr/muse-app-wiki/assets/7818811/5f274734-63c9-4809-ae7b-f2586b117920)
+![features (1)](https://github.com/sungeunchoi-kr/muse-app-wiki/assets/7818811/becf5732-897a-4b52-ba0d-22dc7291759d)
 
 
-This deal is currently limited to 100 members. We might offer limited lifetime licenses again in the future, but the price will never be this low again.
+
+This deal is currently limited to 100 members. We might offer limited lifetime licenses again in the future, but the price will never be this low again. [Buy the Lifetime plan here](https://www.musesessions.co/muse-lifetime-plan)
 
 
 To give you an idea of what’s to come, here are the other plans releasing in May: 
@@ -19,4 +20,4 @@ To give you an idea of what’s to come, here are the other plans releasing in M
 ![unnamed](https://github.com/sungeunchoi-kr/muse-app-wiki/assets/7818811/21e32b8a-c277-4654-add5-da1e5526dc28)
 
 
-Thanks again for your continued support. To claim your lifetime license, visit [https://www.musesessions.co/muse-lifetime-plan](https://www.musesessions.co/muse-lifetime-plan)
+Thanks again for your continued support. [Click here](https://www.musesessions.co/muse-lifetime-plan) to claim your lifetime license. 
