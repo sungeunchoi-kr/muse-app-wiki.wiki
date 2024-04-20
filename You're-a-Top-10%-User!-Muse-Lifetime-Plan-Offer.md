@@ -6,7 +6,9 @@ If you’re seeing this, you’ve been identified as a top 10% active user, and 
 
 Like most other platforms we plan to rollout monthly and yearly subscriptions, but for you, we’re offering a lifetime license and unlimited updates for $250 (limited to 100 licenses). We will release paid plans in May, after which the free version of Muse will be limited.
 
-A chord trigger with infinite possibilities. You can ask for chords in any style you want, and Spark will generate them to be used in your DAW. 
+To buy or read more about the Lifetime Member perks, visit https://www.musesessions.co/muse-lifetime-plan
+
+To give you an idea of what’s to come, here are the plans releasing in May: 
 
 
 ![spark](https://github.com/sungeunchoi-kr/muse-app-wiki/assets/7818811/6bad58ff-a04f-40dc-ad23-7e0caaf06945)
