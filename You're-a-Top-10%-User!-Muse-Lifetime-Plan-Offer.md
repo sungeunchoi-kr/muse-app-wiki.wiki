@@ -21,3 +21,5 @@ To give you an idea of what’s to come, here are the other plans releasing in M
 
 
 Thanks again for your continued support. [Click here](https://www.musesessions.co/muse-lifetime-plan) to claim your lifetime license. 
+
+❤️ The Muse Team
