@@ -1,4 +1,4 @@
-![features (1)](https://github.com/user-attachments/assets/55332f06-8a6e-43cb-8468-f1dea11d47eb)
+![features (1)](https://github.com/user-attachments/assets/d73a2e2e-f2e2-4440-b731-cadadd12093e)
 
 Hey everyone,
 
@@ -16,12 +16,12 @@ What this means:
 
 ![feature](https://github.com/user-attachments/assets/21521513-307f-4f6b-8ab8-ba84be7c0eba)
 
-* Note: Standard HQ audio doesn't trigger auto-mute
+* Note: Standard HQ audio doesn't trigger auto-mute (yet)
 * Automute attack, release, and threshold settings are in Muse's audio settings
 
 ![unnamed(1)](https://github.com/user-attachments/assets/3b16c77c-339c-4423-bd3d-8374e765dd19)
 
-[Here's more info on auto-mute](https://support.musesessions.co/hc/en-us/articles/31939408684308-Automute)
+[Here's more info on auto-mute and how it works](https://support.musesessions.co/hc/en-us/articles/31939408684308-Automute)
 
 Our next update will have more major changes, so we are on the hunt for Beta Testers! To help us ensure the next version of Muse works smoothly, download the beta below, try it out, and send us any feedback and bug reports.
 
