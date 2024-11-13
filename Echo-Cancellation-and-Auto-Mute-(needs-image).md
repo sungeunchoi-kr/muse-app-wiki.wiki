@@ -15,7 +15,7 @@ What this means:
 * Note: Only the device with auto mute enabled will be muted.
 * Note: Only Pro Audio triggers the auto mute. Standard HQ will not.
 
-![unnamed(3)](https://github.com/user-attachments/assets/40556632-4218-40b3-8b3f-b928fb8fd2f)
+![unnamed(3)](https://github.com/user-attachments/assets/40556632-4218-40b3-8b3f-b928fb8fd2f9)
 
 * The image above shows an example of sharing Pro Audio from your computer while Automute is enabled on your talkback mic (Macbook Pro Microphone). Your collaborators will not hear your talkback mic until you stop playing audio from your computer.
 * If you want to adjust the attack, release, and threshold of your Automute, you can do so in Muse's audio settings.
