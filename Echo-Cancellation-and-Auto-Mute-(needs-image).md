@@ -27,6 +27,6 @@ Our next update will have more major changes, so we are on the hunt for Beta Tes
 
 [Download Muse Beta](https://musesessions.co/muse-pro-beta)
 
-  Thanks for your continued support!  
+Thanks for your continued support!
 
 ❤️ The Muse Team
