@@ -1,16 +1,19 @@
 ![features (1)](https://github.com/user-attachments/assets/55332f06-8a6e-43cb-8468-f1dea11d47eb)
 
 
-Hey Musers,
+Hey all,
 
-We have major changes on the way, so we are on the hunt for Beta Testers! The next update will include a significant overhaul that will improve connection reliability. 
+Exciting news! We've made some significant changes to Muse for our next big update, designed to:
 
-If we’re successful, this means there will be less dropouts, more reliable collaboration, and the ability to add potentially hundreds of listeners to your session! 
+* Improve the connection stability of your sessions
+* Improve the audio quality
+* Support larger sessions with more collaborators
+* It's just better... trust us.
 
-  To help us ensure the next version of Muse works smoothly, download the beta below and send us your feedback via the [Contact Form](https://www.musesessions.co/contact) or email support@musesessions.co  
+Before we push it out, we are on the hunt for beta testers to help us ensure everything runs smoothly. If you're interested, please download the beta below, test it out, and send us any feedback and bug reports.
 
 [Download Muse Pro Beta](https://musesessions.co/muse-pro-beta)
 
-  Thanks for your continued support!  Muse team
+Your feedback is invaluable and will directly shape future versions of Muse. Thank you for your support and being a part of our journey — we truly appreciate it!
 
 ❤️ The Muse Team
