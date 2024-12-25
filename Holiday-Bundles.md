@@ -2,6 +2,7 @@
 
 
 Happy holidays! We’re ending the year with a [Holiday Bundle Sale](https://musesessions.co/muse-holiday-bundles) 🎁
+
 Get multiple years of Muse Pro at a discount, Muse swag, and free Spark credits in 2025 and beyond. Here are the details.
 
 
