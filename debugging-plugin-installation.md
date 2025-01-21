@@ -22,6 +22,10 @@ https://www.musesessions.co/desktop-download
 
 If reinstalling doesn't help, you can manually move the plugins into the Components folder.  Here's a link to download the plugins directly to drag into the correct folder.
 
+https://drive.google.com/drive/folders/1VTxEKSPu-KryD9kjKO1M2kFY-yIe9p3c?usp=drive_link
+
+You can do the same with the VST3 plugins located in /Library/Audio/Plug-Ins/VST3
+
 At the very least, dragging in the files manually should help. Give it a shot and let me know how it goes!
 
 Best,
