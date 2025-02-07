@@ -1,7 +1,7 @@
 ![features (1)](https://github.com/user-attachments/assets/55332f06-8a6e-43cb-8468-f1dea11d47eb)
 
 
-Hey all,
+# Hey all,
 
 Exciting news! We've made some significant changes to Muse for our next big update, designed to:
 
