@@ -2,7 +2,9 @@
 
 Hey all,
 
-Introducing our brand new YouTube series GOATED! Each episode will feature a GOAT within the music industry who is an active member on Muse. Oh, and did we mention? There’s a real life farm animal in the room. [Watch GOATED Episode 1.](https://www.youtube.com/watch?v=UyB9SLzzgdo)
+Introducing our brand new YouTube series GOATED! Each episode will feature a GOAT within the music industry who is an active member on Muse. Oh, and did we mention? There’s a real life farm animal in the room.
+
+[Watch GOATED Episode 1.](https://www.youtube.com/watch?v=UyB9SLzzgdo)
 
 
 ![goated-studio](https://github.com/user-attachments/assets/6810e2ea-da31-4d43-a2c2-aa6f14a36f4d)
