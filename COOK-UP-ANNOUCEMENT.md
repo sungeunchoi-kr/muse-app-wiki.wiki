@@ -1,4 +1,4 @@
-![goated-header](https://github.com/user-attachments/assets/c48bb4a4-9392-49b4-af0b-7adaaaa0c896)
+![cookup banner](https://github.com/user-attachments/assets/dcd625cb-bc27-42d6-a126-ab342cde8c19)
 
 Hey all,
 
@@ -6,10 +6,10 @@ Introducing the first episode of Muse "Cook up" Sessions — a behind-the-scenes
 
 In this video, [Breez Kennedy](https://www.instagram.com/breezkennedy/) links up with producer collective [I LIKE THAT](https://www.instagram.com/ilikethatonline/) (Doechii, Drake, Chris Brown) to take on a challenge: make a beat from scratch using sounds from the kitchen. Go check out the video below to hear what they made.
 
-[Watch GOATED Episode 1.](https://www.youtube.com/watch?v=UyB9SLzzgdo)
+[Watch Cook Up Episode 1.](https://www.youtube.com/watch?v=5IZXXiBH_OQ)
 
 
-![goated-studio](https://github.com/user-attachments/assets/6810e2ea-da31-4d43-a2c2-aa6f14a36f4d)
+![cookup thumbnail](https://github.com/user-attachments/assets/c5f52f20-2532-4d48-986a-be95ccaf94a6)
 
 
 With GOATED and now Cook Up kicked off, we’re just getting started. Know anyone that would be a good fit to be featured? [Let us know](https://www.musesessions.co/contact)!
