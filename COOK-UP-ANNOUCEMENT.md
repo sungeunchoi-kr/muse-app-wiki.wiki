@@ -16,5 +16,7 @@ In this video, [Breez Kennedy](https://www.instagram.com/breezkennedy/) links up
 
 With GOATED and now Cook Up kicked off, we’re just getting started. Know anyone that would be a good fit to be featured? [Let us know](https://www.musesessions.co/contact)!
 
+[Watch Cook Up Episode 1.](https://www.youtube.com/watch?v=5IZXXiBH_OQ)
+
 
 Muse Team ❤️
