@@ -4,7 +4,7 @@ Hey all,
 
 Introducing the first episode of [Muse "Cook up" Sessions](https://www.youtube.com/watch?v=5IZXXiBH_OQ) — a behind-the-scenes series that puts you inside real sessions with the artists and producers shaping the future of music. 
 
-In this video, [Breez Kennedy](https://www.instagram.com/breezkennedy/) links up with producer collective [I LIKE THAT](https://www.instagram.com/ilikethatonline/) (Doechii, Drake, Chris Brown) to take on a challenge: make a beat from scratch using sounds from the kitchen. Go check out the video below to hear what they made.
+In this video, [Breez Kennedy](https://www.instagram.com/breezkennedy/) links up with producer collective [I LIKE THAT](https://www.instagram.com/ilikethatonline/) (Doechii, Drake, Chris Brown) to take on a challenge: make a song from scratch using sounds from the kitchen. Go check out the video below to hear what they made.
 
 
 [Watch Cook Up Episode 1.](https://www.youtube.com/watch?v=5IZXXiBH_OQ)
