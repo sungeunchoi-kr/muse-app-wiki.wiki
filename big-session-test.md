@@ -2,6 +2,7 @@
 
 
 Want 1 month of Muse Pro for just 30 minutes of your time?
+
 We’re hosting the largest Muse session ever to test unreleased features, and we need your help!
 Just join us on May 30th at 10am PST to explore the app and help us spot any bugs. You’re also welcome to play your music and share any feedback or feature requests during the session. 
 
