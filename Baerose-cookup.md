@@ -6,7 +6,7 @@ We’re back with Episode 2 of [Muse "Cookup" Sessions](https://www.youtube.com
 
 This episode is chaotic, it's unfiltered, and there's a lot of dancing involved.
 
-Watch Grammy winners [BAEROSE](https://www.instagram.com/baerosewroteit/), [KVRIM](https://www.instagram.com/druoliver/), [Shamyra](https://www.instagram.com/shamyramusic/), and [Drü Oliver](https://www.instagram.com/druoliver/) (Chris Brown, Leon Thomas, Fridayy) take on the challenge to "create a beat using their voice".
+Watch Grammy winners [BAEROSE](https://www.instagram.com/baerosewroteit/), [KVRIM](https://www.instagram.com/kvrim/), [Shamyra](https://www.instagram.com/shamyramusic/), and [Drü Oliver](https://www.instagram.com/druoliver/) (Chris Brown, Leon Thomas, Fridayy) take on the challenge to "create a beat using their voice".
 
 
 [Watch Video](https://www.youtube.com/watch?v=A16vHtoIE1Y)
