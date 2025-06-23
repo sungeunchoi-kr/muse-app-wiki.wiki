@@ -6,7 +6,7 @@ Running into issues you can’t figure out? New to Muse and want a live demo? Ju
 
 We got you.
 
-It’s one hour of dedicated time just for you — a chance to ask questions, get a live walkthrough, troubleshoot issues, or share anything on your mind directly with a member of our team.
+It’s one hour of dedicated time just for our users — a chance to ask questions, get a live walkthrough, troubleshoot issues, or share anything on your mind directly with a member of our team.
 
 
 [SIGN UP FOR OFFICE HOURS](https://bit.ly/4lCGaIz)
