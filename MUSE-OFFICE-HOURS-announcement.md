@@ -9,7 +9,7 @@ We got you.
 It’s one hour of dedicated time just for you — a chance to ask questions, get a live walkthrough, troubleshoot issues, or share anything on your mind directly with a member of our team.
 
 
-[SIGN UP FOR OFFICE HOURS](https://calendar.app.google/cyfNbMS2zmTYC1uGA)
+[SIGN UP FOR OFFICE HOURS](https://bit.ly/4lCGaIz)
 
 And hey, if you’re not having any issues and just want to hang out, meet other Musers, or show us what you’ve been working on, that’s fine too.
 
