@@ -1,4 +1,4 @@
-![Natalie goated](https://github.com/user-attachments/assets/24cc8f34-5397-47c2-8a08-8829d2faf786)
+![Natalie goated](https://github.com/user-attachments/assets/491ebfdb-229a-4a1c-a7e9-0adfc2b8dcd0)
 
 Why do artists fall off? What’s the #1 important thing all artists need? Do you need to live in LA to succeed as an artist?
 
