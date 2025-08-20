@@ -8,7 +8,7 @@ This is your chance to get a sneak peek at the new look, try out some of the upd
 
 [Get the Muse Redesign Beta](https://musesessions.co/muse-beta)
 
-Feel free to let us know any feedback or bug reports by emailing contact@musesessions.co or filling out this [feedback form].(https://docs.google.com/forms/d/e/1FAIpQLSdRBWdW-4EeV7nwHiaJr-BiBsXdwRNeL1RNuKAgTZxTjMa5dw/viewform?usp=sharing&ouid=111233298026400091021)
+Feel free to let us know any feedback or bug reports by emailing contact@musesessions.co or filling out this [feedback form] .(https://docs.google.com/forms/d/e/1FAIpQLSdRBWdW-4EeV7nwHiaJr-BiBsXdwRNeL1RNuKAgTZxTjMa5dw/viewform?usp=sharing&ouid=111233298026400091021)
 
 Your input is important to us, and we're excited to hear what you think!
 
