@@ -2,7 +2,7 @@
 
 Hey all,
 
-We’re back with Episode 2 of [Muse "Cookup" Sessions](https://www.youtube.com/watch?v=A16vHtoIE1Y)!
+We’re back with [Episode 2] (https://www.youtube.com/watch?v=A16vHtoIE1Y) of Muse "Cookup" Sessions!
 
 This episode is chaotic, it's unfiltered, and there's a lot of dancing involved.
 
