@@ -1,4 +1,4 @@
-You're invited to our redesign beta listening party!
+[You're invited to our redesign beta listening party!](https://github.com/user-attachments/assets/72ab81f5-4801-45ae-9722-8e0d2afa4de5)
 
 Everyone who attends gets 1 month of Muse Pro...
 
