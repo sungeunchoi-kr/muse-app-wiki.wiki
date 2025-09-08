@@ -20,4 +20,5 @@ And finally, remember to [download the redesign beta](https://musesessions.co/m
 
 
 Hope to see you all there!
+
 ❤️ The Muse Team
