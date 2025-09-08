@@ -1,6 +1,6 @@
 ![header](https://github.com/user-attachments/assets/72ab81f5-4801-45ae-9722-8e0d2afa4de5)
 
-Everyone who attends gets 1 month of Muse Pro...
+Everyone who attends gets 1 month of Muse Pro!
 
 We recently launched the [Muse redesign beta](https://musesessions.co/muse-beta), and we’re hosting a listening party to show the new build, hear your music, and connect with the community before launch.
 
