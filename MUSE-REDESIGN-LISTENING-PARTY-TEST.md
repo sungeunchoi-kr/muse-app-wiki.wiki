@@ -10,7 +10,7 @@ Where: Virtual on Muse - [Join session](https://www.musesessions.co/enter-sessi
 
 The event will also be livestreamed, so you can preview our new Live-streaming feature if you join as a listener ([livestream link](https://app.beta.musesessions.co/guest-join?clientType=listenonly&code=dadcf28ff49f4adb98180a1f68ed0929))
 
-Remember to [download the redesign](https://musesessions.co/muse-beta) beta before joining, or hop in from your browser.
+Remember to [download the redesign beta](https://musesessions.co/muse-beta) before joining, or hop in from your browser.
 
 Hope to see you all there!
 ❤️ The Muse Team
