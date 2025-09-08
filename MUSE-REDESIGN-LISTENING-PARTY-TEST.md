@@ -4,9 +4,12 @@ Everyone who attends gets 1 month of Muse Pro!
 
 We recently launched the [Muse redesign beta](https://musesessions.co/muse-beta), and we’re hosting a listening party to hear your music and test the new build before launch.
 
-Date: Thursday September 11th 
-Time: 6:30pm PST 
-Where: Virtual on Muse - [Join session](https://www.musesessions.co/enter-session?code=UNGiG9iu&app_url=aHR0cHM6Ly9hcHAuYmV0YS5tdXNlc2Vzc2lvbnMuY28=)
+* Date: Thursday September 11th 
+
+* Time: 6:30pm PST 
+
+* Where: Virtual on Muse - [Join session](https://www.musesessions.co/enter-session?code=UNGiG9iu&app_url=aHR0cHM6Ly9hcHAuYmV0YS5tdXNlc2Vzc2lvbnMuY28=)
+
 
 The event will also be livestreamed, so you can preview our new Live-streaming feature if you join as a listener ([livestream link](https://app.beta.musesessions.co/guest-join?clientType=listenonly&code=dadcf28ff49f4adb98180a1f68ed0929))
 
