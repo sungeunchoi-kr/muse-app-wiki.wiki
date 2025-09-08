@@ -10,10 +10,10 @@ We recently launched the [Muse redesign beta](https://musesessions.co/muse-bet
 
 * Where: Virtual on Muse - [Join session](https://www.musesessions.co/enter-session?code=UNGiG9iu&app_url=aHR0cHM6Ly9hcHAuYmV0YS5tdXNlc2Vzc2lvbnMuY28=)
 
+* The event will also be livestreamed, so you can preview our new Live-streaming feature if you join as a listener ([livestream link](https://app.beta.musesessions.co/guest-join?clientType=listenonly&code=dadcf28ff49f4adb98180a1f68ed0929))
 
-The event will also be livestreamed, so you can preview our new Live-streaming feature if you join as a listener ([livestream link](https://app.beta.musesessions.co/guest-join?clientType=listenonly&code=dadcf28ff49f4adb98180a1f68ed0929))
 
-* Be prepared to play your tracks if you want to share your music with the community! If you prefer to submit it to us beforehand, send it to gloria@musesessions.co.
+Be prepared to play your tracks if you want to share your music with the community! If you prefer to submit it to us beforehand, send it to gloria@musesessions.co.
 
 Remember to [download the redesign beta](https://musesessions.co/muse-beta) before joining, or hop in from your browser.
 
