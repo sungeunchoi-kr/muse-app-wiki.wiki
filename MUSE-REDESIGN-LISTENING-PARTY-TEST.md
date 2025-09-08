@@ -2,7 +2,7 @@
 
 Everyone who attends gets 1 month of Muse Pro!
 
-We recently launched the [Muse redesign beta](https://musesessions.co/muse-beta), and we’re hosting a listening party to show the new build, hear your music, and connect with the community before launch.
+We recently launched the [Muse redesign beta](https://musesessions.co/muse-beta), and we’re hosting a listening party to hear your music and test the new build before launch.
 
 Date: Thursday September 11th 
 Time: 6:30pm PST 
