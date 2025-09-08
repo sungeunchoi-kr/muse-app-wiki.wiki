@@ -12,11 +12,11 @@ We recently launched the [Muse redesign beta](https://musesessions.co/muse-bet
 
 * The event will also be livestreamed, so you can preview our new Live-streaming feature if you join as a listener ([livestream link](https://app.beta.musesessions.co/guest-join?clientType=listenonly&code=dadcf28ff49f4adb98180a1f68ed0929))
 
-[RSVP NOW](https://docs.google.com/forms/d/e/1FAIpQLSfes4QRzGxH0x_ro6wpQQJ20C361XQd1n9ydp59uhxC3CcHLA/viewform?usp=sharing&ouid=111233298026400091021)
+* [RSVP NOW](https://docs.google.com/forms/d/e/1FAIpQLSfes4QRzGxH0x_ro6wpQQJ20C361XQd1n9ydp59uhxC3CcHLA/viewform?usp=sharing&ouid=111233298026400091021)
 
 Be prepared to play your tracks if you want to share your music with the community! If you prefer to submit it to us beforehand, send it to gloria@musesessions.co.
 
-Remember to [download the redesign beta](https://musesessions.co/muse-beta) before joining, or hop in from your browser.
+And finally, remember to [download the redesign beta](https://musesessions.co/muse-beta) before joining, or hop in from your browser.
 
 
 Hope to see you all there!
