@@ -28,4 +28,5 @@ This is a major milestone for us, and we’d love your input.
 Please fill out our [feedback form](https://docs.google.com/forms/d/1wTs29vrfrPm1P8zNZ2GKZGBdOttr9aZDqocl2NK28ZM/viewform?ts=68c73359&edit_requested=true) with any feedback, bug reports, or questions. We want to know what you think!
 
 Best,
+
 Muse Team ❤️
