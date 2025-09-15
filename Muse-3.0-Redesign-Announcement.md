@@ -8,7 +8,7 @@ Since Muse launched in 2021, we've added countless new features, but the design 
 
 The result is Muse 3.0 - designed to look cleaner, feel more intuitive, and better support the new features we have coming up.
 
-[Update to Muse 3.0](https://musesessions.co/download)
+[Update to Muse 3.0!!!](https://musesessions.co/download)
 
 Here's what changed:
 * Fresh, modern look & feel
@@ -25,10 +25,7 @@ Looking ahead, we’ll also be hosting more events for our community. From liste
 
 This is a major milestone for us, and we’d love your input. 
 
-If you have feedback, bug reports, or questions, please [fill out our feedback form](https://docs.google.com/forms/d/1wTs29vrfrPm1P8zNZ2GKZGBdOttr9aZDqocl2NK28ZM/viewform?ts=68c73359&edit_requested=true). 
-
-We want to know what you think!
-
+Please [fill out our feedback form](https://docs.google.com/forms/d/1wTs29vrfrPm1P8zNZ2GKZGBdOttr9aZDqocl2NK28ZM/viewform?ts=68c73359&edit_requested=true) with any feedback, bug reports, or questions. We want to know what you think!
 
 Best,
 Muse Team ❤️
