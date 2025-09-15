@@ -23,7 +23,8 @@ Here's what changed:
 
 Looking ahead, we’ll also be hosting more events for our community. From listening parties and songwriting camps to livestreams with industry pros, giving you more ways to connect with each other and access opportunities.
 
-This is a major milestone for us, and we’d love your input. If you have feedback, bug reports, or questions, please [fill out our feedback form.](https://docs.google.com/forms/d/1wTs29vrfrPm1P8zNZ2GKZGBdOttr9aZDqocl2NK28ZM/viewform?ts=68c73359&edit_requested=true). 
+This is a major milestone for us, and we’d love your input. 
+If you have feedback, bug reports, or questions, please [fill out our feedback form.](https://docs.google.com/forms/d/1wTs29vrfrPm1P8zNZ2GKZGBdOttr9aZDqocl2NK28ZM/viewform?ts=68c73359&edit_requested=true). 
 
 We want to know what you think!
 
