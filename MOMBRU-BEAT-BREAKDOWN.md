@@ -1,9 +1,8 @@
-![cookup banner](https://github.com/user-attachments/assets/253a58ae-f90a-4895-898c-536118b26ae4)
+![cookup banner](https://github.com/user-attachments/assets/2a398d4c-8d9f-4cdf-aa36-ae88fb2b629)
 
 Hey all,
 
-GRAMMY-nominated producer MOMBRU just broke down the beat behind Fridayy’s “Baddest in the Room”🔥
-Learn how he uses 808s and vocal layers to bring out Fridayy's signature sound.
+Fridayy's "Baddest in the Room" just went Gold! Producer MOMBRU breaks down the track’s production, showing how he uses 808s and layered vocals to capture Fridayy’s signature sound 🔥
 
 [Watch Video](https://youtu.be/23ByJc501vE?si=qZq3YogsFVB-c6TZ)
 
