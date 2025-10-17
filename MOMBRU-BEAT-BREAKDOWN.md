@@ -1,4 +1,4 @@
-![cookup banner](https://github.com/user-attachments/assets/2a398d4c-8d9f-4cdf-aa36-ae88fb2b629)
+![cookup banner](https://github.com/user-attachments/assets/2a398d4c-8d9f-4cdf-aa36-ae88fb2b6292)
 
 Hey all,
 
