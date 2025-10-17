@@ -2,7 +2,7 @@
 
 Hey all,
 
-Fridayy's "Baddest in the Room" just went Gold! Producer MOMBRU breaks down the track’s production, showing how he uses 808s and layered vocals to capture Fridayy’s signature sound 🔥
+Fridayy's "Baddest in the Room" just went Gold! Producer MOMBRU breaks down the track’s production and how he uses 808s and layered vocals to capture Fridayy’s signature sound 🔥
 
 [Watch Video](https://youtu.be/23ByJc501vE?si=qZq3YogsFVB-c6TZ)
 
