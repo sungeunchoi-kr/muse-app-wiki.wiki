@@ -1,17 +1,14 @@
-![cyber-monday](https://github.com/user-attachments/assets/2ff8daed-eb8b-4cf6-9f51-d30b5b63265b)
+![listening-party](https://github.com/user-attachments/assets/91652968-5b46-45f6-8350-cf4668f0322d)
 
-Muse and Spark are 40% off!! 😍
+Want to share your music and get real streams?
 
-Unlock your favorite virtual studio for the best price you'll ever see. 
+We’re excited to announce Muse’s newest Apple Music live streaming feature! To celebrate, we’re hosting a Livestream Listening Party this Friday, December 5 from 6-7 PM PST. Submit your song and every listener in the room will count as a real stream, 100 people = 100 streams! 
 
-Pro features include:
+Want your track played? Submit your Apple Music song link [here](https://forms.gle/s2vdvDGecZxU1kCz8).
 
-* Unlimited session time
-* Lossless audio (up to PCM 32 bit)
-* Permanent rooms, larger sessions, and more!
+Not submitting? Join the party, discover new artists, and meet fellow Musers!
+Share the link below with your friends. The bigger the room, the more streams for everyone. 
 
-[Visit this link](https://musesessions.co/cyber-monday) or use code CYBERMUSE25 to claim your discount. Your future sessions will thank you.
-
-This offer ends on December 1, 2025 11:59 PM PST. ⌛
+[Join the listening party](https://features-listening-party.muse-app.pages.dev/guest-join?clientType=listenonly&code=04a46ae2f01042f6b0a9faced16fa936)
 
 ❤️ The Muse Team
