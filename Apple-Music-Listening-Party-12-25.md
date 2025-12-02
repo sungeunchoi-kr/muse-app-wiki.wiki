@@ -1,4 +1,4 @@
-![listening-party](https://github.com/user-attachments/assets/8e882fdb-3640-4515-b3ec-bb57bd65d11b)
+![listening-party](https://github.com/user-attachments/assets/9d807ebe-bcd5-4f6c-8589-58f763fffb82)
 
 Want to share your music and get real streams?
 
